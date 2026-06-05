@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="IBB Development - Software development solutions to meet your business needs.">
+    <title>IBB Development | Modern Software Solutions</title>
+    <style>
+        /* Base Styles & Variables */
+        :root {
+            --primary-bg: #0f172a;
+            --secondary-bg: #1e293b;
+            --accent: #3b82f6;
+            --accent-hover: #2563eb;
+            --text-main: #f8fafc;
+            --text-muted: #cbd5e1;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--primary-bg);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 5%;
+            background-color: rgba(15, 23, 42, 0.95);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid #334155;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        .nav-links a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 5%;
+            background: linear-gradient(135deg, var(--primary-bg) 0%, var(--secondary-bg) 100%);
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            padding: 0.8rem 2rem;
+            background-color: var(--accent);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        /* Sections */
+        section {
+            padding: 5rem 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: var(--text-main);
+        }
+
+        /* About & Services Grids */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background-color: var(--secondary-bg);
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid #334155;
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--accent);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        /* Contact Section */
+        .contact-info {
+            background-color: var(--secondary-bg);
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 3rem;
+            border-radius: 8px;
+            text-align: center;
+            border: 1px solid #334155;
+        }
+
+        .contact-info p {
+            margin: 1rem 0;
+            font-size: 1.1rem;
+        }
+
+        .contact-info a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--secondary-bg);
+            border-top: 1px solid #334155;
+            color: var(--text-muted);
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .nav-links { display: none; /* Can add a hamburger menu later */ }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">IBB <span>Development</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Building Digital Solutions for Your Business</h1>
+        <p>Ibrahim Boudaouara | Independent Software Developer</p>
+        <p>From complex backend systems to modern front-end experiences, I tackle diverse projects to help businesses meet their technical needs and scale effectively.</p>
+        <a href="#contact" class="btn">Let's Work Together</a>
+    </section>
+
+    <section id="services">
+        <h2 class="section-title">What I Do</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Custom Web Development</h3>
+                <p>Building fast, responsive, and scalable web applications using modern frameworks like React, Next.js, and Vue.js tailored to your specific business requirements.</p>
+            </div>
+            <div class="card">
+                <h3>Business Automation</h3>
+                <p>Streamlining your workflows by developing bespoke software tools, system integrations, and scripts that save time and reduce manual labor.</p>
+            </div>
+            <div class="card">
+                <h3>Scalable Architecture</h3>
+                <p>Designing backend systems with TypeScript, Express.js, and containerized deployment (Docker) to ensure your business infrastructure is ready for future expansion.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" style="background-color: var(--secondary-bg);">
+        <h2 class="section-title">About IBB Development</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center; color: var(--text-muted);">
+            <p style="margin-bottom: 1rem;">Founded by Ibrahim Boudaouara, IBB Development operates as an independent software practice with a clear vision: delivering high-quality, practical code that solves real business problems.</p>
+            <p>While currently operating independently, IBB Development is structured with expansion in mind. Whether you need a quick MVP to test a market idea, a complex database integration, or a complete system overhaul, I have the versatility to tackle diverse projects and deliver results.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-info">
+            <p>Ready to discuss your next project?</p>
+            <p><strong>Name:</strong> Ibrahim Boudaouara</p>
+            <p><strong>Phone:</strong> <a href="tel:438-499-5929">438-499-5929</a></p>
+            <p><strong>Email:</strong> <a href="mailto:ibb-dev@mail.com">ibb-dev@mail.com</a></p>
+            <p><strong>Location:</strong> Montreal, QC</p>
+            <div style="margin-top: 2rem;">
+                <a href="mailto:ibb-dev@mail.com" class="btn">Send an Email</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 IBB Development. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
